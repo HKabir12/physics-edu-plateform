@@ -68,11 +68,11 @@ export default function HeroSection() {
           {/* Text Content */}
           <div className="mx-auto max-w-lg text-center lg:ml-0 lg:w-1/2 lg:text-left">
             <h1 className="mt-8 max-w-2xl text-xl font-bold leading-tight lg:mt-0 lg:text-5xl">
-              <ColourfulText text="SAFWAN’S CHEMISTRY SOLUTION" />
+              <ColourfulText text="Masud's Physics Care" />
             </h1>
 
             <p className="mt-8 max-w-2xl text-pretty text-lg">
-              আপনার পূর্ণাঙ্গ কেমিস্ট্রি প্রস্তুতির গন্তব্য। এখানে শুরু হচ্ছে
+              আপনার পূর্ণাঙ্গ পদার্থবিজ্ঞান প্রস্তুতির গন্তব্য। এখানে শুরু হচ্ছে
               আপনার মাস্টারি যাত্রা!
             </p>
 
@@ -98,8 +98,8 @@ export default function HeroSection() {
           {/* Hero Image */}
           <div className="relative lg:mt-0 lg:ml-8 lg:w-1/2 flex justify-center lg:justify-end">
             <Image
-              src="/scslogo.jpg"
-              alt="Safwan Chemistry Logo"
+              src="https://i.ibb.co.com/qLVQ01tL/nextjs.jpg"
+              alt="Masud's Physics Care Logo"
               width={400}
               height={100}
               className="rounded-lg object-contain"

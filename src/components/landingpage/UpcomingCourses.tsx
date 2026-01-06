@@ -14,25 +14,25 @@ import { Button } from "@/components/ui/button";
 
 const courses = [
   {
-    title: "HSC 2026 রসায়ন স্পেশাল ব্যাচ",
+    title: "HSC 2026 ফিজিক্স  স্পেশাল ব্যাচ",
     start: "শুরু: নভেম্বর ১৫, ২০২5",
     duration: "সময়কাল: ৪ মাস",
-    desc: "অধ্যাপক সাফওয়ান স্যারের তত্ত্বাবধানে পূর্ণাঙ্গ প্রস্তুতি কোর্স।",
-    img: "/course1.jpg",
+    desc: "অধ্যাপক মাসুদ স্যারের তত্ত্বাবধানে পূর্ণাঙ্গ প্রস্তুতি কোর্স।",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     title: "Admission Crash Program 2025",
     start: "শুরু: ডিসেম্বর ৫, ২০২৫",
     duration: "সময়কাল: ২ মাস",
     desc: "বিশ্ববিদ্যালয় ভর্তি পরীক্ষার জন্য টার্গেটভিত্তিক রিভিশন ও মডেল টেস্ট।",
-    img: "/course1.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
-    title: "SSC Chemistry Foundation Batch",
+    title: "SSC Physics Foundation Batch",
     start: "শুরু: জানুয়ারি ১০, ২০২৬",
     duration: "সময়কাল: ৩ মাস",
     desc: "SSC শিক্ষার্থীদের জন্য মূলভিত্তি গঠনের কোর্স।",
-    img: "/images/course3.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
 ];
 

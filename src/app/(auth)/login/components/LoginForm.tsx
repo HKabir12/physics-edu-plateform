@@ -51,7 +51,7 @@ export default function LoginForm() {
         লগইন করুন
       </h2>
       <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-300 text-center">
-        Safwan’s Chemistry Solution এ আপনার একাউন্টে লগইন করুন
+        Masud’s Physics Care এ আপনার একাউন্টে লগইন করুন
       </p>
 
       <form className="my-8" onSubmit={handleSubmit}>

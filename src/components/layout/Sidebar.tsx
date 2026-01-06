@@ -182,8 +182,8 @@ const DashboardSidebar = () => {
             <SidebarMenuItem>
               <SidebarMenuButton asChild>
                 <Link href="/">
-                  <Image src="/scslogo.jpg" alt="scs" width={20} height={20} />
-                  <span>SCS</span>
+                  <Image src="https://i.ibb.co.com/qLVQ01tL/nextjs.jpg" alt="scs" width={20} height={20} />
+                  <span>MPC</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>

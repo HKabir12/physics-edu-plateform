@@ -6,9 +6,9 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata = {
-  title: "আমাদের সম্পর্কে | সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "আমাদের সম্পর্কে | মাসুদ’স ফিজিক্স কেয়ার",
   description:
-    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির কেমিস্ট্রি ইনস্টিটিউট — সাফওয়ান’স কেমিস্ট্রি সলিউশন সম্পর্কে জানুন।",
+    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির ফিজিক্স ইনস্টিটিউট — মাসুদ’স ফিজিক্স কেয়ার সম্পর্কে জানুন।",
 };
 
 export default function AboutPage() {
@@ -21,12 +21,12 @@ export default function AboutPage() {
         <div className="container mx-auto px-6 md:px-12 text-center">
           <h1 className="text-4xl md:text-5xl font-bold ">
             সম্পর্কে{" "}
-            <span className="text-blue-600">সাফওয়ান’স কেমিস্ট্রি সলিউশন</span>
+            <span className="text-blue-600">মাসুদ’স ফিজিক্স কেয়ার</span>
           </h1>
           <p className="max-w-3xl mx-auto text-lg leading-relaxed">
-            “সাফওয়ান’স কেমিস্ট্রি সলিউশন (SCS)” পাবনার অন্যতম শীর্ষস্থানীয়
-            কেমিস্ট্রি কোচিং ইনস্টিটিউট। আমাদের লক্ষ্য HSC ও ভর্তি পরীক্ষার
-            শিক্ষার্থীদের জন্য কেমিস্ট্রিকে সহজ, যুক্তিসঙ্গত ও আনন্দদায়ক করে
+            “মাসুদ’স ফিজিক্স কেয়ার (MPC)” পাবনার অন্যতম শীর্ষস্থানীয়
+            ফিজিক্স কোচিং ইনস্টিটিউট। আমাদের লক্ষ্য HSC ও ভর্তি পরীক্ষার
+            শিক্ষার্থীদের জন্য ফিজিক্সকে সহজ, যুক্তিসঙ্গত ও আনন্দদায়ক করে
             তোলা।
           </p>
         </div>
@@ -52,7 +52,7 @@ export default function AboutPage() {
         </div>
         <div className="relative h-80 w-full">
           <Image
-            src="/classroom.jpg"
+            src="https://i.ibb.co.com/qLVQ01tL/nextjs.jpg"
             alt="SCS Classroom"
             fill
             className="object-cover rounded-2xl shadow-lg"
@@ -67,7 +67,7 @@ export default function AboutPage() {
         <h2 className="text-4xl font-bold mb-10">আমাদের গাইড ও পরামর্শক</h2>
         <div className="flex flex-col md:flex-row items-center gap-10 justify-center">
           <Image
-            src="/safwanvai.jpg"
+            src="https://i.ibb.co.com/Myr1KHgt/IMG-20250518-211002.jpg"
             alt="Sir Safwan"
             width={220}
             height={220}
@@ -75,14 +75,14 @@ export default function AboutPage() {
           />
           <div className="max-w-md text-left">
             <h3 className="text-2xl font-semibold ">
-              মোঃ গোলাম রাব্বী সাফওয়ান
+              মোঃ রেহমান মাসুদ 
             </h3>
             <p className="text-gray-500 mb-3">
-              প্রতিষ্ঠাতা ও প্রধান প্রশিক্ষক, সাফওয়ান’স কেমিস্ট্রি সলিউশন
+              প্রতিষ্ঠাতা ও প্রধান প্রশিক্ষক, মাসুদ’স ফিজিক্স কেয়ার
             </p>
             <p className=" leading-relaxed mb-6">
-              সাফওয়ান স্যার একজন নিবেদিতপ্রাণ শিক্ষক যিনি দীর্ঘদিন ধরে HSC ও
-              ভর্তি পরীক্ষার কেমিস্ট্রি পড়াচ্ছেন। তাঁর উদ্ভাবনী শিক্ষণশৈলী ও
+              মাসুদ স্যার একজন নিবেদিতপ্রাণ শিক্ষক যিনি দীর্ঘদিন ধরে HSC ও
+              ভর্তি পরীক্ষার ফিজিক্স পড়াচ্ছেন। তাঁর উদ্ভাবনী শিক্ষণশৈলী ও
               পরীক্ষাভিত্তিক কৌশল হাজারো শিক্ষার্থীকে অসাধারণ ফলাফল করতে সাহায্য
               করেছে।
             </p>
@@ -121,10 +121,10 @@ export default function AboutPage() {
       {/* CTA Section */}
       <section className="py-20 text-center">
         <h2 className="text-3xl font-semibold  mb-4">
-          কেমিস্ট্রিতে তোমার যাত্রা শুরু করতে প্রস্তুত?
+         ফিজিক্সকে তোমার যাত্রা শুরু করতে প্রস্তুত?
         </h2>
         <p className=" mb-8 max-w-xl mx-auto">
-          আজই সাফওয়ান’স কেমিস্ট্রি সলিউশনে যোগ দাও এবং বিশেষজ্ঞ নির্দেশনা, সেরা
+          আজই মাসুদ’স ফিজিক্স কেয়ারে যোগ দাও এবং বিশেষজ্ঞ নির্দেশনা, সেরা
           রিসোর্স ও কাঠামোবদ্ধ শিক্ষার মাধ্যমে তোমার প্রস্তুতিকে পরবর্তী স্তরে
           নিয়ে যাও।
         </p>

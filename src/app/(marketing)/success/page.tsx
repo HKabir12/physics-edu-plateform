@@ -42,7 +42,7 @@ const SuccessPage = () => {
       batch: "HSC-21",
       university: "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
       subject: "তথ্য ও যোগাযোগ প্রযুক্তি ইনস্টিটিউট IIT",
-      desc: "Safwan স্যারের ক্লাসের জন্য আমি admission পরীক্ষায় অসাধারণভাবে পারফর্ম করতে পেরেছি।",
+      desc: "মাসুদ স্যারের ক্লাসের জন্য আমি admission পরীক্ষায় অসাধারণভাবে পারফর্ম করতে পেরেছি।",
       img: "https://i.ibb.co.com/CKZHz6JY/kabir-resume.jpg",
     },
     {
@@ -82,7 +82,7 @@ const SuccessPage = () => {
       batch: "HSC-23",
       university: "Dhaka Medical College",
       subject: "MBBS",
-      desc: "Safwan স্যারের কনসেপ্ট ক্লিয়ার করার style একদম ইউনিক!",
+      desc: "মাসুদ স্যারের কনসেপ্ট ক্লিয়ার করার style একদম ইউনিক!",
       img: "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?q=80&w=3000&auto=format&fit=crop",
     },
   ];

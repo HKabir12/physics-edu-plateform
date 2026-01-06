@@ -7,9 +7,9 @@ import ContactLottieFile from "./components/ContactLottieFile";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 export const metadata = {
-  title: "যোগাযোগ | সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "যোগাযোগ | মাসুদ’স ফিজিক্স কেয়ার",
   description:
-    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির কেমিস্ট্রি ইনস্টিটিউট — সাফওয়ান’স কেমিস্ট্রি সলিউশন এর সাথে যোগাযোগ করুন।",
+    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির ফিজিক্স ইনস্টিটিউট — মাসুদ’স ফিজিক্স কেয়ার এর সাথে যোগাযোগ করুন।",
 };
 
 export default function ContactPage() {
@@ -76,8 +76,8 @@ export default function ContactPage() {
 
           {/* Contact Info */}
           <div className="mt-16 text-center  space-y-2">
-            <p>ঠিকানা: রাধানগর এডওয়ার্ড কলেজ পাবনা</p>
-            <p>ইমেইল: info@safwanschemistry.com</p>
+            <p>ঠিকানা:জোড়া কবর এডওয়ার্ড কলেজ পাবনা</p>
+            <p>ইমেইল: info@masudphysicscare.com</p>
             <p>মোবাইল: +880 1700 000000</p>
           </div>
         </div>
@@ -85,7 +85,7 @@ export default function ContactPage() {
           <ContactLottieFile />
         </div>
       </div>
-      <LocationsSection />
+      {/* <LocationsSection /> */}
     </main>
     <Footer></Footer>
     </>

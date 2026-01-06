@@ -10,7 +10,7 @@ const mentors = [
     education: "এম.এসসি (রসায়ন), ঢাকা বিশ্ববিদ্যালয়",
     experience: "অভিজ্ঞতা: ৫+ বছর",
     phone: "📞 ০১৭১২-১২৩৪৫৬",
-    img: "/mahbubvai.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     name: "আর্মান হোসেন",
@@ -18,7 +18,7 @@ const mentors = [
     education: "এমবিএ, রাজশাহী বিশ্ববিদ্যালয়",
     experience: "অভিজ্ঞতা: ৪+ বছর",
     phone: "📞 ০১৭১৩-৯৮৭৬৫৪",
-    img: "/armanvai.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     name: "তারিকুল ইসলাম",
@@ -26,15 +26,15 @@ const mentors = [
     education: "বিবিএ, সরকারি এডওয়ার্ড কলেজ, পাবনা",
     experience: "অভিজ্ঞতা: ৩+ বছর",
     phone: "📞 ০১৭১৪-৫৫৫৮৮৮",
-    img: "/images/mentor3.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     name: "শামিমা আক্তার",
-    role: "পরীক্ষা নিয়ন্ত্রক",
-    education: "এম.এসসি (পদার্থবিজ্ঞান), রাজশাহী বিশ্ববিদ্যালয়",
+    role: "পরীক্ষা নিয়ন্ত্রক",
+    education: "এম.এসসি (পদার্থবিজ্ঞান), রাজশাহী বিশ্ববিদ্যালয়",
     experience: "অভিজ্ঞতা: ৬+ বছর",
     phone: "📞 ০১৭১৫-৭৭৭৯৯৯",
-    img: "/images/mentor4.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     name: "তানভির হাসান",
@@ -42,15 +42,15 @@ const mentors = [
     education: "বিএসসি (শিক্ষা), জাতীয় বিশ্ববিদ্যালয়",
     experience: "অভিজ্ঞতা: ৪+ বছর",
     phone: "📞 ০১৭১৬-৩৩৩২২২",
-    img: "/images/mentor5.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
   {
     name: "রফিক আহমেদ",
     role: "সহযোগী ও যোগাযোগ কর্মকর্তা",
-    education: "বি.এ (ইংরেজি), পাবনা বিশ্ববিদ্যালয়",
+    education: "বি.এ (ইংরেজি), পাবনা বিশ্ববিদ্যালয়",
     experience: "অভিজ্ঞতা: ২+ বছর",
     phone: "📞 ০১৭১৭-১১২২৩৩",
-    img: "/images/mentor6.jpg",
+    img: "https://i.ibb.co.com/qLVQ01tL/nextjs.jpg",
   },
 ];
 

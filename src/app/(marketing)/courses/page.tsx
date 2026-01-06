@@ -5,9 +5,9 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "কোর্সসমূহ | সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "কোর্সসমূহ | মাসুদ’স ফিজিক্স কেয়ার",
   description:
-    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির কেমিস্ট্রি ইনস্টিটিউট — সাফওয়ান’স কেমিস্ট্রি সলিউশন এর জনপ্রিয় কোর্সসমূহ সম্পর্কে জানুন।",
+    "পাবনার সবচেয়ে বিশ্বস্ত HSC ও ভর্তি প্রস্তুতির কেমিস্ট্রি ইনস্টিটিউট — মাসুদ’স ফিজিক্স কেয়ার এর জনপ্রিয় কোর্সসমূহ সম্পর্কে জানুন।",
 };
 
 export default function AllCoursesPage() {
@@ -19,8 +19,8 @@ export default function AllCoursesPage() {
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold">আমাদের জনপ্রিয় কোর্সসমূহ</h1>
           <p className="mt-4 ">
-            পাবনার সবচেয়ে বিশ্বস্ত কেমিস্ট্রি ইনস্টিটিউট — সাফওয়ান’স
-            কেমিস্ট্রি সলিউশন
+            পাবনার সবচেয়ে বিশ্বস্ত ফিজিক্স ইনস্টিটিউট — মাসুদ’স ফিজিক্স কেয়ার
+           
           </p>
           <Separator className="my-6 mx-auto w-24 bg-primary h-1 rounded" />
         </div>

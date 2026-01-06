@@ -5,8 +5,8 @@ import "./globals.css";
 import ClientProviders from "@/Providers/authProvider/ClientProviders";
 
 export const metadata: Metadata = {
-  title: "সাফওয়ান’স কেমিস্ট্রি সলিউশন",
-  description: "একটি ব্যাপক কেমিস্ট্রি শেখার প্ল্যাটফর্ম।",
+  title: "মাসুদ’স ফিজিক্স কেয়ার | একটি ব্যাপক ফিজিক্স শেখার প্ল্যাটফর্ম",
+  description: "একটি ব্যাপক ফিজিক্স শেখার প্ল্যাটফর্ম।",
   icons: {
     icon: "https://i.ibb.co/JRCsjDmr/scslogo.jpg",
     shortcut: "https://i.ibb.co/JRCsjDmr/scslogo.jpg",

@@ -5,7 +5,7 @@ import DashboardSidebar from "@/components/layout/Sidebar";
 import SidebarIcon from "@/components/utilities/SidebarIcon";
 
 export const metadata = {
-  title: "Dashboard | সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "Dashboard | মাসুদ’স ফিজিক্স কেয়ার",
   description: "ব্যবহারকারীর ড্যাশবোর্ড পেজ",
 };
 

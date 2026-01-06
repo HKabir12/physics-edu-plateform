@@ -5,14 +5,14 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata = {
-  title: "সাইন আপ পেজ । সাফওয়ান’স কেমিস্ট্রি সলিউশন",
-  description: "সাইন আপ পেজ । সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "সাইন আপ পেজ । মাসুদ’স ফিজিক্স কেয়ার",
+  description: "সাইন আপ পেজ । মাসুদ’স ফিজিক্স কেয়ার",
 };
 const SignUp = () => {
   return (
     <>
       <Navbar></Navbar>
-      <div className="flex flex-col-reverse md:flex-row items-center justify-center py-6 sm:space-y-0 md:space-x-8">
+      <div className=" flex flex-col-reverse md:flex-row items-center justify-center">
         <SignupForm />
         <SigninLottieFile />
       </div>

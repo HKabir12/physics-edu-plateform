@@ -38,7 +38,7 @@ export default function SignupForm() {
         নিবন্ধন করুন
       </h2>
       <p className="mt-2 text-sm text-neutral-600 dark:text-neutral-300 text-center">
-        Safwan’s Chemistry Solution এ আপনার একাউন্ট তৈরি করুন
+       Masud’s Physics Care এ আপনার একাউন্ট তৈরি করুন
       </p>
 
       <form className="my-8" onSubmit={handleSubmit}>

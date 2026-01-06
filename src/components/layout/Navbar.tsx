@@ -104,15 +104,13 @@ export default function Navbar() {
         <Link href="/">
           <div className="flex items-center space-x-2 rounded-full p-2 hover:bg-accent/20 transition duration-200 ease-in-out cursor-pointer overflow-hidden">
             <Image
-              src="/scslogo.jpg"
+              src="https://i.ibb.co.com/qLVQ01tL/nextjs.jpg"
               alt="SCS Logo"
               width={40}
               height={40}
               className="rounded-full"
             />
-            <div className="text-lg font-bold">
-              সাফওয়ান’স কেমিস্ট্রি সলিউশন
-            </div>
+            <div className="text-lg font-bold">মাসুদ’স ফিজিক্স কেয়ার</div>
           </div>
         </Link>
 
@@ -175,7 +173,7 @@ export default function Navbar() {
             <SheetContent side="right">
               <SheetHeader>
                 <SheetTitle className="font-bold my-2">
-                  সাফওয়ান’স কেমিস্ট্রি সলিউশন
+                  মাসুদ’স ফিজিক্স কেয়ার
                 </SheetTitle>
                 <SheetDescription>
                   <div className="flex flex-col gap-6">

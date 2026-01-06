@@ -6,8 +6,8 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata = {
-  title: "লগইন পেজ । সাফওয়ান’স কেমিস্ট্রি সলিউশন",
-  description: "লগইন পেজ । সাফওয়ান’স কেমিস্ট্রি সলিউশন",
+  title: "লগইন পেজ । মাসুদ’স ফিজিক্স কেয়ার",
+  description: "লগইন পেজ । মাসুদ’স ফিজিক্স কেয়ার",
 };
 const LoginPage = () => {
   return (

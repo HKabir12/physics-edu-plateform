@@ -10,13 +10,13 @@ export default function Footer() {
   ];
 
   const contactInfo = {
-    email: "info@safwanschemistry.com",
+    email: "info@masudphysicscare.com",
     headOffice: {
       phone: "+880123456789",
-      address: "Radhanagar, Govt. Edward College, Pabna",
+      address: "জোড়া কবর, Govt. Edward College, Pabna",
     },
     SubOffice: {
-      phone: "+880987654321",
+      phone: "+880987654321", 
     },
   };
 
@@ -37,18 +37,18 @@ export default function Footer() {
           <div className="md:col-span-2 lg:col-span-2 space-y-4 flex flex-col items-center md:items-start">
             <Link href="/" className="inline-flex items-center gap-3">
               <Image
-                src="/scslogo.jpg"
+                src="https://i.ibb.co.com/qLVQ01tL/nextjs.jpg"
                 alt="SCS Logo"
                 width={45}
                 height={45}
                 className="rounded-full shadow-lg"
               />
               <span className="font-extrabold text-xl text-emerald-400">
-                সাফওয়ান’স কেমিস্ট্রি সলিউশন
+                মাসুদ’স ফিজিক্স কেয়ার
               </span>
             </Link>
             <p className="text-sm text-gray-400 max-w-md text-center md:text-left">
-              তোমার নির্ভরযোগ্য সঙ্গী উন্নত কেমিস্ট্রি কনসেপ্ট আয়ত্তে আনার জন্য
+              তোমার নির্ভরযোগ্য সঙ্গী উন্নত ফিজিক্স কনসেপ্ট আয়ত্তে আনার জন্য
               এবং একাডেমিক সফলতা অর্জনের লক্ষ্যে।
             </p>
 
@@ -148,7 +148,7 @@ export default function Footer() {
                 <div>
                   <p className="font-medium text-white">Sub Office</p>
                   <address className="not-italic text-gray-400">
-                    Radhanagar, Govt. Edward College, Pabna
+                    জোড়া কবর, Govt. Edward College, Pabna
                   </address>
                 </div>
               </div>
@@ -159,18 +159,18 @@ export default function Footer() {
         {/* ---- COPYRIGHT ---- */}
         <div className="mt-12 pt-8 border-t border-gray-700/50 text-center space-y-1">
           <p className="text-sm">
-            © {new Date().getFullYear()} Safwan’s Chemistry Solution. All Rights
+            © {new Date().getFullYear()} Masud’s Physics Care. All Rights
             Reserved.
           </p>
           <p className="text-xs">
             Developer{" "}
             <Link
-              href="https://hkabir-portfolio.netlify.app/" target="_blank"
+              href="https://www.nexovatelabs.com" target="_blank"
               className="hover:text-emerald-400 transition-colors"
             >
-              <span className="text-green-600 ">Humaon Kabir</span>
+              <span className="text-green-600 ">NexovaeLabs</span>
             </Link>{" "}
-            – Jahangirnagar University, IIT
+            – Jahangirnagar University
           </p>
         </div>
       </div>
